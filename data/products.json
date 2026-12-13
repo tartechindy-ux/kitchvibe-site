@@ -1,166 +1,135 @@
 {
-  "updated_at": "2026-12-11T15:22:00",
-  "source": "n8n",
+  "updated_at": "2026-12-13T15:44:45.665Z",
+  "source": "yt-boi",
   "products": [
     {
-      "slug": "handheld-milk-frother",
-      "title": "Handheld Milk Frother",
-      "category": "Coffee & Tea",
-      "badge": "New",
-      "summary": "Latte foam in 15 seconds, no machine needed. We whipped oat milk straight in the mug and it held the foam all the way to the last sip.",
-      "highlights": [
-        "Rechargeable over USB-C, no AA batteries",
-        "Two whisk heads: foam and stir",
-        "Stand keeps the wet whisk off the counter"
-      ],
-      "amazon_url": "https://www.amazon.com/s?k=handheld+milk+frother&tag=yourtag-20",
+      "slug": "air-fryer-accessories-set-of-12-2nt7",
+      "title": "Air Fryer Accessories Set of 12",
+      "category": "Appliances",
+      "badge": "Popular",
+      "summary": "Quality air fryer accessories set of 12 for your kitchen.",
+      "highlights": [],
+      "amazon_url": "https://www.amazon.com/dp/B07PRF2NT7?tag=tartech01-20",
       "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
-      "cover": "",
-      "images": [],
-      "video": "",
-      "has_reel": true,
-      "posted_at": "2026-12-11T15:20:00",
-      "demo": true
-    },
-    {
-      "slug": "magnetic-knife-strip",
-      "title": "Magnetic Wall Knife Strip",
-      "category": "Storage",
-      "badge": "",
-      "summary": "Got six knives out of the drawer and onto the wall in five minutes. The magnet grabs a full chef's knife without a wobble.",
-      "highlights": [
-        "Wood face won't scratch blades",
-        "Screws and anchors included",
-        "Frees up a whole drawer"
+      "cover": "images/air-fryer-accessories-set-of-12-2nt7/How to Air Fry in Your Convection Oven： Step-by-Step Tutorial [Ge4fLYTa7S0]_still1.jpg",
+      "images": [
+        "images/air-fryer-accessories-set-of-12-2nt7/How to Air Fry in Your Convection Oven： Step-by-Step Tutorial [Ge4fLYTa7S0]_still1.jpg",
+        "images/air-fryer-accessories-set-of-12-2nt7/How to Air Fry in Your Convection Oven： Step-by-Step Tutorial [Ge4fLYTa7S0]_still2.jpg",
+        "images/air-fryer-accessories-set-of-12-2nt7/How to Air Fry in Your Convection Oven： Step-by-Step Tutorial [Ge4fLYTa7S0]_still3.jpg",
+        "images/air-fryer-accessories-set-of-12-2nt7/Tips, Tricks, and Hacks How to Use Air Fryer LG Oven [gPCOLt72Jio]_still1.jpg",
+        "images/air-fryer-accessories-set-of-12-2nt7/Tips, Tricks, and Hacks How to Use Air Fryer LG Oven [gPCOLt72Jio]_still2.jpg",
+        "images/air-fryer-accessories-set-of-12-2nt7/Tips, Tricks, and Hacks How to Use Air Fryer LG Oven [gPCOLt72Jio]_still3.jpg"
       ],
-      "amazon_url": "https://www.amazon.com/s?k=magnetic+wall+knife+strip&tag=yourtag-20",
-      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
-      "cover": "",
-      "images": [],
-      "video": "",
-      "has_reel": true,
-      "posted_at": "2026-12-09T18:05:00",
-      "demo": true
-    },
-    {
-      "slug": "silicone-stretch-lids",
-      "title": "Silicone Stretch Lids (12-pack)",
-      "category": "Storage",
-      "badge": "",
-      "summary": "Stretches over bowls, cans and half a lemon. We tested them on everything in the fridge and swapped out a full roll of plastic wrap.",
-      "highlights": [
-        "12 sizes from 2.5 to 8 inches",
-        "Dishwasher and microwave safe",
-        "Grips glass, metal and ceramic"
-      ],
-      "amazon_url": "https://www.amazon.com/s?k=silicone+stretch+lids+12-pack&tag=yourtag-20",
-      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
-      "cover": "",
-      "images": [],
-      "video": "",
-      "has_reel": true,
-      "posted_at": "2026-12-07T12:40:00",
-      "demo": true
-    },
-    {
-      "slug": "instant-read-thermometer",
-      "title": "Instant-Read Meat Thermometer",
-      "category": "Gadgets",
-      "badge": "Fan favorite",
-      "summary": "Reads in about two seconds, so the steak comes out right instead of guessed. The fold-out probe makes it easy to keep in a drawer.",
-      "highlights": [
-        "Backlit screen for grilling at night",
-        "Magnet back sticks to the fridge",
-        "Auto-off when you fold it closed"
-      ],
-      "amazon_url": "https://www.amazon.com/s?k=instant-read+meat+thermometer&tag=yourtag-20",
-      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
-      "cover": "",
-      "images": [],
-      "video": "",
-      "has_reel": true,
-      "posted_at": "2026-12-05T19:10:00",
-      "demo": true
-    },
-    {
-      "slug": "herb-keeper",
-      "title": "Fresh Herb Keeper",
-      "category": "Storage",
-      "badge": "",
-      "summary": "Cilantro that lasts two weeks instead of three days. Change the water, close the lid, done.",
-      "highlights": [
-        "Fits in a fridge door",
-        "Clear so you can see the water level",
-        "Works for asparagus too"
-      ],
-      "amazon_url": "https://www.amazon.com/s?k=fresh+herb+keeper&tag=yourtag-20",
-      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
-      "cover": "",
-      "images": [],
-      "video": "",
+      "video": null,
       "has_reel": false,
-      "posted_at": "2026-12-03T10:30:00",
-      "demo": true
+      "posted_at": "2026-12-07T22:15:52.465Z"
     },
     {
-      "slug": "electric-pepper-grinder",
-      "title": "Rechargeable Pepper Grinder",
+      "slug": "huusk-kitchen-scissors-heavy-duty-tdyv",
+      "title": "Huusk Kitchen Scissors Heavy Duty",
       "category": "Gadgets",
-      "badge": "",
-      "summary": "One-handed grinding with a light on the end, which is great over a dark pan. Adjust from fine to coarse with a twist.",
-      "highlights": [
-        "Ceramic burr, adjustable grind",
-        "USB-C charging base",
-        "Works for salt or pepper"
-      ],
-      "amazon_url": "https://www.amazon.com/s?k=rechargeable+pepper+grinder&tag=yourtag-20",
+      "badge": "Popular",
+      "summary": "Quality huusk kitchen scissors heavy duty for your kitchen.",
+      "highlights": [],
+      "amazon_url": "https://www.amazon.com/dp/B0DNFFTDYV?tag=tartech01-20",
       "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
-      "cover": "",
-      "images": [],
-      "video": "",
-      "has_reel": true,
-      "posted_at": "2026-11-30T17:45:00",
-      "demo": true
-    },
-    {
-      "slug": "bench-scraper",
-      "title": "Stainless Bench Scraper",
-      "category": "Prep & Baking",
-      "badge": "",
-      "summary": "The cheapest tool in the video and the one we grab the most: scoop chopped veg, cut dough, clean the board.",
-      "highlights": [
-        "Ruler marks along the edge",
-        "Comfortable rounded grip",
-        "Dishwasher safe"
+      "cover": "images/huusk-kitchen-scissors-heavy-duty-tdyv/MAD SHARK Heavy Duty Poultry Shears, Kitchen Shears with Non-Slip Handle Safety Lock [LX65mAtuCyY]_still1.jpg",
+      "images": [
+        "images/huusk-kitchen-scissors-heavy-duty-tdyv/MAD SHARK Heavy Duty Poultry Shears, Kitchen Shears with Non-Slip Handle Safety Lock [LX65mAtuCyY]_still1.jpg",
+        "images/huusk-kitchen-scissors-heavy-duty-tdyv/MAD SHARK Heavy Duty Poultry Shears, Kitchen Shears with Non-Slip Handle Safety Lock [LX65mAtuCyY]_still2.jpg",
+        "images/huusk-kitchen-scissors-heavy-duty-tdyv/MAD SHARK Heavy Duty Poultry Shears, Kitchen Shears with Non-Slip Handle Safety Lock [LX65mAtuCyY]_still3.jpg",
+        "images/huusk-kitchen-scissors-heavy-duty-tdyv/Aaeiirey Kitchen Scissors Heavy Duty Poultry Shears Steel [qJ0HeSwV_4g]_still1.jpg",
+        "images/huusk-kitchen-scissors-heavy-duty-tdyv/Aaeiirey Kitchen Scissors Heavy Duty Poultry Shears Steel [qJ0HeSwV_4g]_still2.jpg",
+        "images/huusk-kitchen-scissors-heavy-duty-tdyv/Aaeiirey Kitchen Scissors Heavy Duty Poultry Shears Steel [qJ0HeSwV_4g]_still3.jpg"
       ],
-      "amazon_url": "https://www.amazon.com/s?k=stainless+bench+scraper&tag=yourtag-20",
-      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
-      "cover": "",
-      "images": [],
-      "video": "",
+      "video": null,
       "has_reel": false,
-      "posted_at": "2026-11-27T13:15:00",
-      "demo": true
+      "posted_at": "2026-12-07T22:15:52.759Z"
     },
     {
-      "slug": "mini-waffle-maker",
-      "title": "Mini Waffle Maker",
-      "category": "Small Appliances",
-      "badge": "",
-      "summary": "Four-inch waffles in about four minutes, and it stores in a cabinet. Kids made their own breakfast with it in the video.",
-      "highlights": [
-        "Non-stick plates wipe clean",
-        "Ready light when it's hot",
-        "Also does hash browns and paninis"
-      ],
-      "amazon_url": "https://www.amazon.com/s?k=mini+waffle+maker&tag=yourtag-20",
+      "slug": "handheld-vacuum-sealer-for-food-g9kh",
+      "title": "Handheld Vacuum Sealer for Food",
+      "category": "Gadgets",
+      "badge": "Popular",
+      "summary": "Quality handheld vacuum sealer for food for your kitchen.",
+      "highlights": [],
+      "amazon_url": "https://www.amazon.com/dp/B0HJ88G9KH?tag=tartech01-20",
       "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
-      "cover": "",
-      "images": [],
-      "video": "",
-      "has_reel": true,
-      "posted_at": "2026-11-24T09:00:00",
-      "demo": true
+      "cover": "images/handheld-vacuum-sealer-for-food-g9kh/If You Need a Vacuum Sealer, Then You Need to Watch This ⧸ Chef Preserve Vacuum Sealer [wYP_oeos_YY]_still1.jpg",
+      "images": [
+        "images/handheld-vacuum-sealer-for-food-g9kh/If You Need a Vacuum Sealer, Then You Need to Watch This ⧸ Chef Preserve Vacuum Sealer [wYP_oeos_YY]_still1.jpg",
+        "images/handheld-vacuum-sealer-for-food-g9kh/If You Need a Vacuum Sealer, Then You Need to Watch This ⧸ Chef Preserve Vacuum Sealer [wYP_oeos_YY]_still2.jpg",
+        "images/handheld-vacuum-sealer-for-food-g9kh/If You Need a Vacuum Sealer, Then You Need to Watch This ⧸ Chef Preserve Vacuum Sealer [wYP_oeos_YY]_still3.jpg",
+        "images/handheld-vacuum-sealer-for-food-g9kh/FoodSaver Handheld Vacuum Sealer - How to Seal [KJTAb1WN1cA]_still1.jpg",
+        "images/handheld-vacuum-sealer-for-food-g9kh/FoodSaver Handheld Vacuum Sealer - How to Seal [KJTAb1WN1cA]_still2.jpg",
+        "images/handheld-vacuum-sealer-for-food-g9kh/FoodSaver Handheld Vacuum Sealer - How to Seal [KJTAb1WN1cA]_still3.jpg"
+      ],
+      "video": null,
+      "has_reel": false,
+      "posted_at": "2026-12-07T22:15:52.930Z"
+    },
+    {
+      "slug": "mixing-bowls-with-lids-set-7fdv",
+      "title": "Mixing Bowls with Lids Set",
+      "category": "Prep",
+      "badge": "Popular",
+      "summary": "Quality mixing bowls with lids set for your kitchen.",
+      "highlights": [],
+      "amazon_url": "https://www.amazon.com/dp/B0DD7X7FDV?tag=tartech01-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "images/mixing-bowls-with-lids-set-7fdv/Equipment Review： Best Stainless-Steel & Glass Mixing Bowls (Open Stock, Sets) & Our Testing Winners [6naOQ_5ZU_U]_still1.jpg",
+      "images": [
+        "images/mixing-bowls-with-lids-set-7fdv/Equipment Review： Best Stainless-Steel & Glass Mixing Bowls (Open Stock, Sets) & Our Testing Winners [6naOQ_5ZU_U]_still1.jpg",
+        "images/mixing-bowls-with-lids-set-7fdv/Equipment Review： Best Stainless-Steel & Glass Mixing Bowls (Open Stock, Sets) & Our Testing Winners [6naOQ_5ZU_U]_still2.jpg",
+        "images/mixing-bowls-with-lids-set-7fdv/Equipment Review： Best Stainless-Steel & Glass Mixing Bowls (Open Stock, Sets) & Our Testing Winners [6naOQ_5ZU_U]_still3.jpg",
+        "images/mixing-bowls-with-lids-set-7fdv/THERMOMIX ® TM6 HOW TO SERIES ｜ 05 HOW TO ASSEMBLE THE THERMOMIX® TM6 MIXING BOWL AND MIXING KNIFE [HEKru_cSNlQ]_still1.jpg",
+        "images/mixing-bowls-with-lids-set-7fdv/THERMOMIX ® TM6 HOW TO SERIES ｜ 05 HOW TO ASSEMBLE THE THERMOMIX® TM6 MIXING BOWL AND MIXING KNIFE [HEKru_cSNlQ]_still2.jpg",
+        "images/mixing-bowls-with-lids-set-7fdv/THERMOMIX ® TM6 HOW TO SERIES ｜ 05 HOW TO ASSEMBLE THE THERMOMIX® TM6 MIXING BOWL AND MIXING KNIFE [HEKru_cSNlQ]_still3.jpg"
+      ],
+      "video": null,
+      "has_reel": false,
+      "posted_at": "2026-12-07T22:15:53.151Z"
+    },
+    {
+      "slug": "stove-top-shelf-30-inch-bpp2",
+      "title": "Stove Top Shelf 30 Inch",
+      "category": "Storage",
+      "badge": "Popular",
+      "summary": "Quality stove top shelf 30 inch for your kitchen.",
+      "highlights": [],
+      "amazon_url": "https://www.amazon.com/dp/B0BPFXBPP2?tag=tartech01-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "images/stove-top-shelf-30-inch-bpp2/Installing Stainless Steel Stove Gap Covers [8asCZTbdZKk]_still1.jpg",
+      "images": [
+        "images/stove-top-shelf-30-inch-bpp2/Installing Stainless Steel Stove Gap Covers [8asCZTbdZKk]_still1.jpg",
+        "images/stove-top-shelf-30-inch-bpp2/Installing Stainless Steel Stove Gap Covers [8asCZTbdZKk]_still2.jpg",
+        "images/stove-top-shelf-30-inch-bpp2/Installing Stainless Steel Stove Gap Covers [8asCZTbdZKk]_still3.jpg",
+        "images/stove-top-shelf-30-inch-bpp2/Stove Top Shelf 30 Inch   Silicone Strong Magnetic Heat Insulated Shelf Review [O2-7L2zTwFI]_still1.jpg",
+        "images/stove-top-shelf-30-inch-bpp2/Stove Top Shelf 30 Inch   Silicone Strong Magnetic Heat Insulated Shelf Review [O2-7L2zTwFI]_still2.jpg",
+        "images/stove-top-shelf-30-inch-bpp2/Stove Top Shelf 30 Inch   Silicone Strong Magnetic Heat Insulated Shelf Review [O2-7L2zTwFI]_still3.jpg"
+      ],
+      "video": null,
+      "has_reel": false,
+      "posted_at": "2026-12-07T22:15:53.379Z"
+    },
+    {
+      "slug": "mop-broom-holder-wall-mount-dpb7",
+      "title": "Mop Broom Holder Wall Mount",
+      "category": "Storage",
+      "badge": "",
+      "summary": "Quality mop broom holder wall mount for your kitchen.",
+      "highlights": [],
+      "amazon_url": "https://www.amazon.com/dp/B0BDLCDPB7?tag=tartech01-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "images/mop-broom-holder-wall-mount-dpb7/Every Home Needs This Wall Mounted Mop and Broom Holder and Hanger! [mV-xtn7BAEw]_still1.jpg",
+      "images": [
+        "images/mop-broom-holder-wall-mount-dpb7/Every Home Needs This Wall Mounted Mop and Broom Holder and Hanger! [mV-xtn7BAEw]_still1.jpg",
+        "images/mop-broom-holder-wall-mount-dpb7/Every Home Needs This Wall Mounted Mop and Broom Holder and Hanger! [mV-xtn7BAEw]_still2.jpg",
+        "images/mop-broom-holder-wall-mount-dpb7/Every Home Needs This Wall Mounted Mop and Broom Holder and Hanger! [mV-xtn7BAEw]_still3.jpg"
+      ],
+      "video": null,
+      "has_reel": false,
+      "posted_at": "2026-12-07T22:15:53.784Z"
     }
   ]
 }
