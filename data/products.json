@@ -1,0 +1,166 @@
+{
+  "updated_at": "2026-12-11T15:22:00",
+  "source": "n8n",
+  "products": [
+    {
+      "slug": "handheld-milk-frother",
+      "title": "Handheld Milk Frother",
+      "category": "Coffee & Tea",
+      "badge": "New",
+      "summary": "Latte foam in 15 seconds, no machine needed. We whipped oat milk straight in the mug and it held the foam all the way to the last sip.",
+      "highlights": [
+        "Rechargeable over USB-C, no AA batteries",
+        "Two whisk heads: foam and stir",
+        "Stand keeps the wet whisk off the counter"
+      ],
+      "amazon_url": "https://www.amazon.com/s?k=handheld+milk+frother&tag=yourtag-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "",
+      "images": [],
+      "video": "",
+      "has_reel": true,
+      "posted_at": "2026-12-11T15:20:00",
+      "demo": true
+    },
+    {
+      "slug": "magnetic-knife-strip",
+      "title": "Magnetic Wall Knife Strip",
+      "category": "Storage",
+      "badge": "",
+      "summary": "Got six knives out of the drawer and onto the wall in five minutes. The magnet grabs a full chef's knife without a wobble.",
+      "highlights": [
+        "Wood face won't scratch blades",
+        "Screws and anchors included",
+        "Frees up a whole drawer"
+      ],
+      "amazon_url": "https://www.amazon.com/s?k=magnetic+wall+knife+strip&tag=yourtag-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "",
+      "images": [],
+      "video": "",
+      "has_reel": true,
+      "posted_at": "2026-12-09T18:05:00",
+      "demo": true
+    },
+    {
+      "slug": "silicone-stretch-lids",
+      "title": "Silicone Stretch Lids (12-pack)",
+      "category": "Storage",
+      "badge": "",
+      "summary": "Stretches over bowls, cans and half a lemon. We tested them on everything in the fridge and swapped out a full roll of plastic wrap.",
+      "highlights": [
+        "12 sizes from 2.5 to 8 inches",
+        "Dishwasher and microwave safe",
+        "Grips glass, metal and ceramic"
+      ],
+      "amazon_url": "https://www.amazon.com/s?k=silicone+stretch+lids+12-pack&tag=yourtag-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "",
+      "images": [],
+      "video": "",
+      "has_reel": true,
+      "posted_at": "2026-12-07T12:40:00",
+      "demo": true
+    },
+    {
+      "slug": "instant-read-thermometer",
+      "title": "Instant-Read Meat Thermometer",
+      "category": "Gadgets",
+      "badge": "Fan favorite",
+      "summary": "Reads in about two seconds, so the steak comes out right instead of guessed. The fold-out probe makes it easy to keep in a drawer.",
+      "highlights": [
+        "Backlit screen for grilling at night",
+        "Magnet back sticks to the fridge",
+        "Auto-off when you fold it closed"
+      ],
+      "amazon_url": "https://www.amazon.com/s?k=instant-read+meat+thermometer&tag=yourtag-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "",
+      "images": [],
+      "video": "",
+      "has_reel": true,
+      "posted_at": "2026-12-05T19:10:00",
+      "demo": true
+    },
+    {
+      "slug": "herb-keeper",
+      "title": "Fresh Herb Keeper",
+      "category": "Storage",
+      "badge": "",
+      "summary": "Cilantro that lasts two weeks instead of three days. Change the water, close the lid, done.",
+      "highlights": [
+        "Fits in a fridge door",
+        "Clear so you can see the water level",
+        "Works for asparagus too"
+      ],
+      "amazon_url": "https://www.amazon.com/s?k=fresh+herb+keeper&tag=yourtag-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "",
+      "images": [],
+      "video": "",
+      "has_reel": false,
+      "posted_at": "2026-12-03T10:30:00",
+      "demo": true
+    },
+    {
+      "slug": "electric-pepper-grinder",
+      "title": "Rechargeable Pepper Grinder",
+      "category": "Gadgets",
+      "badge": "",
+      "summary": "One-handed grinding with a light on the end, which is great over a dark pan. Adjust from fine to coarse with a twist.",
+      "highlights": [
+        "Ceramic burr, adjustable grind",
+        "USB-C charging base",
+        "Works for salt or pepper"
+      ],
+      "amazon_url": "https://www.amazon.com/s?k=rechargeable+pepper+grinder&tag=yourtag-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "",
+      "images": [],
+      "video": "",
+      "has_reel": true,
+      "posted_at": "2026-11-30T17:45:00",
+      "demo": true
+    },
+    {
+      "slug": "bench-scraper",
+      "title": "Stainless Bench Scraper",
+      "category": "Prep & Baking",
+      "badge": "",
+      "summary": "The cheapest tool in the video and the one we grab the most: scoop chopped veg, cut dough, clean the board.",
+      "highlights": [
+        "Ruler marks along the edge",
+        "Comfortable rounded grip",
+        "Dishwasher safe"
+      ],
+      "amazon_url": "https://www.amazon.com/s?k=stainless+bench+scraper&tag=yourtag-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "",
+      "images": [],
+      "video": "",
+      "has_reel": false,
+      "posted_at": "2026-11-27T13:15:00",
+      "demo": true
+    },
+    {
+      "slug": "mini-waffle-maker",
+      "title": "Mini Waffle Maker",
+      "category": "Small Appliances",
+      "badge": "",
+      "summary": "Four-inch waffles in about four minutes, and it stores in a cabinet. Kids made their own breakfast with it in the video.",
+      "highlights": [
+        "Non-stick plates wipe clean",
+        "Ready light when it's hot",
+        "Also does hash browns and paninis"
+      ],
+      "amazon_url": "https://www.amazon.com/s?k=mini+waffle+maker&tag=yourtag-20",
+      "instagram_url": "https://www.instagram.com/the_kitch_vibe/",
+      "cover": "",
+      "images": [],
+      "video": "",
+      "has_reel": true,
+      "posted_at": "2026-11-24T09:00:00",
+      "demo": true
+    }
+  ]
+}
