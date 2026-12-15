@@ -55,7 +55,7 @@
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https:\/\//i.test(u || '') ? u : '';
-const safeMedia = u => /^(https:\/\/|media\/|\.\/media\/)[^\s"'<>]+$/i.test(u || '') ? u : '';
+const safeMedia = u => /^(https:\/\/|media\/|\.\/media\/|images\/)[^\s"'<>]+$/i.test(u || '') ? u : '';
 const tones = ['#E9DCC8','#F1E6D6','#E4D3BB','#EEE2D0','#DCC9AE','#F3EADF'];
 const icons = {
   'Coffee & Tea':'<path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 11h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v3M11 3v3M14 3v3"/>',
