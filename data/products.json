@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:15:59.494961Z",
+  "updated_at": "2026-12-26T16:30:00.000Z",
   "count": 3,
   "affiliateDisclosure": "As an Amazon Associate, we earn from qualifying purchases.",
   "products": [
@@ -9,16 +9,11 @@
       "title": "Instant Pot Duo 7-in-1 Electric Pressure Cooker",
       "shortName": "Instant Pot Duo",
       "category": "kitchen",
-      "url": "https://www.amazon.com/dp/B07VHF7YMW?tag=tartech01-20",
+      "amazon_url": "https://www.amazon.com/dp/B07VHF7YMW?tag=tartech01-20",
       "cover": "https://m.media-amazon.com/images/I/71V1LrY1MSL._AC_SL1500_.jpg",
-      "media": [
-        {
-          "kind": "img",
-          "src": "https://m.media-amazon.com/images/I/71V1LrY1MSL._AC_SL1500_.jpg"
-        }
-      ],
+      "media": [{"kind": "img", "src": "https://m.media-amazon.com/images/I/71V1LrY1MSL._AC_SL1500_.jpg"}],
       "desc": "Instant Pot Duo 7-in-1 Electric Pressure Cooker - Quality kitchen essential.",
-      "added_at": "2026-12-26T16:15:59.495549Z"
+      "added_at": "2026-12-26T16:30:00.000Z"
     },
     {
       "id": "B08N5WRWNW",
@@ -26,16 +21,11 @@
       "title": "Ninja Foodi 9-in-1 Pressure Cooker",
       "shortName": "Ninja Foodi Cooker",
       "category": "kitchen",
-      "url": "https://www.amazon.com/dp/B08N5WRWNW?tag=tartech01-20",
-      "cover": "https://m.media-amazon.com/images/I/71diX0zJ2WL._AC_SL1500_.jpg",
-      "media": [
-        {
-          "kind": "img",
-          "src": "https://m.media-amazon.com/images/I/71diX0zJ2WL._AC_SL1500_.jpg"
-        }
-      ],
+      "amazon_url": "https://www.amazon.com/dp/B08N5WRWNW?tag=tartech01-20",
+      "cover": "https://m.media-amazon.com/images/I/71Swqqe7XAL._AC_SL1500_.jpg",
+      "media": [{"kind": "img", "src": "https://m.media-amazon.com/images/I/71Swqqe7XAL._AC_SL1500_.jpg"}],
       "desc": "Ninja Foodi 9-in-1 Pressure Cooker - Quality kitchen essential.",
-      "added_at": "2026-12-26T16:15:59.495563Z"
+      "added_at": "2026-12-26T16:30:00.000Z"
     },
     {
       "id": "B09BKRX2JY",
@@ -43,16 +33,11 @@
       "title": "KitchenAid Artisan Stand Mixer",
       "shortName": "KitchenAid Mixer",
       "category": "kitchen",
-      "url": "https://www.amazon.com/dp/B09BKRX2JY?tag=tartech01-20",
-      "cover": "https://m.media-amazon.com/images/I/71edLrP6mML._AC_SL1500_.jpg",
-      "media": [
-        {
-          "kind": "img",
-          "src": "https://m.media-amazon.com/images/I/71edLrP6mML._AC_SL1500_.jpg"
-        }
-      ],
+      "amazon_url": "https://www.amazon.com/dp/B09BKRX2JY?tag=tartech01-20",
+      "cover": "https://images.pexels.com/photos/4551832/pexels-photo-4551832.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "media": [{"kind": "img", "src": "https://images.pexels.com/photos/4551832/pexels-photo-4551832.jpeg?auto=compress&cs=tinysrgb&w=800"}],
       "desc": "KitchenAid Artisan Stand Mixer - Quality kitchen essential.",
-      "added_at": "2026-12-26T16:15:59.495573Z"
+      "added_at": "2026-12-26T16:30:00.000Z"
     }
   ]
 }
