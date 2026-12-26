@@ -1,1 +1,49 @@
-{"test": true}
+{
+  "lastUpdated": "2026-12-26T15:41:35.966Z",
+  "count": 3,
+  "affiliateDisclosure": "As an Amazon Associate, we earn from qualifying purchases.",
+  "products": [
+    {
+      "id": "B07VHF7YMW",
+      "slug": "instant-pot-duo-7-in-1-electric-pressure-cooker",
+      "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker",
+      "shortName": "Instant Pot Duo 7",
+      "category": "kitchen",
+      "affiliateUrl": "https://www.amazon.com/dp/B07VHF7YMW?tag=tartech01-20",
+      "additionalImages": [],
+      "seoTitle": "Instant Pot Duo 7-in-1 Electric Pressure Cooker | TheKitchVibe",
+      "metaDescription": "Instant Pot Duo 7-in-1 Electric Pressure Cooker - Quality kitchen essential at a great price.",
+      "highlights": [],
+      "updatedAt": "2026-12-26T15:41:35.966Z",
+      "featured": true
+    },
+    {
+      "id": "B08N5WRWNW",
+      "slug": "ninja-foodi-9-in-1-pressure-cooker",
+      "name": "Ninja Foodi 9-in-1 Pressure Cooker",
+      "shortName": "Ninja Foodi 9",
+      "category": "kitchen",
+      "affiliateUrl": "https://www.amazon.com/dp/B08N5WRWNW?tag=tartech01-20",
+      "additionalImages": [],
+      "seoTitle": "Ninja Foodi 9-in-1 Pressure Cooker | TheKitchVibe",
+      "metaDescription": "Ninja Foodi 9-in-1 Pressure Cooker - Quality kitchen essential at a great price.",
+      "highlights": [],
+      "updatedAt": "2026-12-26T15:41:35.966Z",
+      "featured": true
+    },
+    {
+      "id": "B09BKRX2JY",
+      "slug": "kitchenaid-artisan-stand-mixer",
+      "name": "KitchenAid Artisan Stand Mixer",
+      "shortName": "KitchenAid Artisan Stand Mixer",
+      "category": "kitchen",
+      "affiliateUrl": "https://www.amazon.com/dp/B09BKRX2JY?tag=tartech01-20",
+      "additionalImages": [],
+      "seoTitle": "KitchenAid Artisan Stand Mixer | TheKitchVibe",
+      "metaDescription": "KitchenAid Artisan Stand Mixer - Quality kitchen essential at a great price.",
+      "highlights": [],
+      "updatedAt": "2026-12-26T15:41:35.966Z",
+      "featured": true
+    }
+  ]
+}
